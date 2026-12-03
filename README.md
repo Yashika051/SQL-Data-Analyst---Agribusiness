@@ -1,17 +1,14 @@
 # 🌾 Agricultural Data Analysis in MySQL
+
 ### From Raw Crop Data to Agribusiness Insights
 
-<p align="center">
-  <strong>SQL Data Analyst Internship</strong><br>
-  YuvaIntern · Henry Harvin | September – October 2026
-</p>
+**SQL Data Analyst Internship**  
+YuvaIntern · Henry Harvin | September – October 2026
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-Design-2E8B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Domain-Agribusiness-6B8E23?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Project-4%20Weeks-8A9A5B?style=for-the-badge" />
-</p>
+![MySQL](https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Database Design](https://img.shields.io/badge/Database-Design-2E8B57?style=for-the-badge)
+![Agribusiness](https://img.shields.io/badge/Domain-Agribusiness-6B8E23?style=for-the-badge)
+![Four Weeks](https://img.shields.io/badge/Project-4%20Weeks-8A9A5B?style=for-the-badge)
 
 ---
 
@@ -23,6 +20,8 @@ This project brings together four weeks of SQL-based work completed during my **
 
 The goal was to explore agribusiness data, identify meaningful patterns and translate analytical findings into practical business insights.
 
+---
+
 ## 🧭 Project Journey
 
 A four-stage workflow connecting data preparation to business insights.
@@ -32,81 +31,59 @@ flowchart LR
     A["01 · Data Cleaning"] --> B["02 · Database Design"]
     B --> C["03 · Performance Analysis"]
     C --> D["04 · Reporting & Visualization"]
-
-    style A fill:#E8F0DF,stroke:#6B8E23,color:#263A20
-    style B fill:#E8F0DF,stroke:#6B8E23,color:#263A20
-    style C fill:#E8F0DF,stroke:#6B8E23,color:#263A20
-    style D fill:#E8F0DF,stroke:#6B8E23,color:#263A20
 ```
+
+---
 
 ## 📂 Weekly Breakdown
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Each stage is documented in an individual report and supported by a dedicated project repository. All four reports are available in the `Weekly Reports` folder.
 
 ### 01 · Data Cleaning & Preparation
 
-**The foundation**
+*The foundation*
 
 - Explored agricultural crop production data.
 - Handled missing and inconsistent values.
 - Prepared records for structured analysis.
 
-[↗ Week 1 Repository](https://github.com/Yashika051/agribusiness-crop-production)
-
-[📄 Week 1 Report](Weekly_Reports/SQL_Data_Analyst-Agribusiness_Week_1.pdf) 
-
-</td>
-<td width="50%" valign="top">
+🔗 [Week 1 Repository](https://github.com/Yashika051/agribusiness-crop-production)  
+📄 [Week 1 Report](Weekly%20Reports/SQL%20Data%20Analyst%20-%20Agribusiness%20_%20Week%201.pdf)
 
 ### 02 · Database Design & SQL
 
-**Building the structure**
+*Building the structure*
 
 - Designed a relational agribusiness database.
 - Defined entities and relationships.
 - Developed SQL queries for data retrieval and analysis.
 
-[↗ Week 2 Repository](https://github.com/Yashika051/agribusiness-data-modeling-sql)
-
-[📄 Week 2 Report](reports/Week2_Report.pdf)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+🔗 [Week 2 Repository](https://github.com/Yashika051/agribusiness-data-modeling-sql)  
+📄 [Week 2 Report](Weekly%20Reports/SQL%20Data%20Analyst%20-%20Agribusiness%20_%20Week%202%20%281%29.pdf)
 
 ### 03 · Performance Analysis
 
-**Finding the patterns**
+*Finding the patterns*
 
 - Analysed crop production and yield.
 - Compared farm and seasonal performance.
 - Examined operational cost distribution.
 
-[↗ Week 3 Repository](https://github.com/Yashika051/agribusiness-performance-analysis-sql)
-
-[📄 Week 3 Report](reports/Week3_Report.pdf)
-
-</td>
-<td width="50%" valign="top">
+🔗 [Week 3 Repository](https://github.com/Yashika051/agribusiness-performance-analysis-sql)  
+📄 [Week 3 Report](Weekly%20Reports/SQL%20Data%20Analyst%20-%20Agribusiness%20_%20Week%203%20%281%29.pdf)
 
 ### 04 · Reporting & Visualization
 
-**Communicating the insights**
+*Communicating the insights*
 
 - Organized analytical findings.
 - Created visual representations of results.
 - Presented observations and business recommendations.
 
-[↗ Week 4 Repository](https://github.com/Yashika051/agribusiness-reporting-visualization-sql)
+🔗 [Week 4 Repository](https://github.com/Yashika051/agribusiness-reporting-visualization-sql)  
+📄 [Week 4 Report](Weekly%20Reports/SQL%20Data%20Analyst%20-%20Agribusiness%20_%20Week%204%20%281%29.pdf)
 
-[📄 Week 4 Report](reports/Week4_Report.pdf)
-
-</td>
-</tr>
-</table>
+---
 
 ## 📊 Project Highlights
 
@@ -122,11 +99,13 @@ A few observations from the performance analysis:
 
 > These findings are based on the Week 3 agribusiness analysis and its modeled records. They are not national agricultural statistics.
 
+---
+
 ## 🗂️ Dataset
 
 The initial analysis uses the **India Crop Production – State Wise** dataset, sourced from Kaggle.
 
-| Dataset attribute | Details |
+| Dataset Attribute | Details |
 |---|---:|
 | Records | 246,091 |
 | Columns | 7 |
@@ -134,42 +113,42 @@ The initial analysis uses the **India Crop Production – State Wise** dataset, 
 | Districts | 646 |
 | Crops | 124 |
 | Seasons | 6 |
-| Time period | 1997–2015 |
+| Time Period | 1997–2015 |
 
 The later stages extend the work into a relational agribusiness database covering farms, crops, locations, production, inputs, costs, markets and sales.
 
+---
+
 ## 🛠️ Tools & Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" />
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-00758F?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 - **MySQL 8.0.45** – Database development and SQL analysis
 - **MySQL Workbench** – Query execution and database management
 - **SQL** – Data cleaning, joins, aggregations, relational modeling and analytical queries
-- **PDF reporting** – Project documentation and presentation
+- **PDF Reporting** – Project documentation and presentation
+
+---
 
 ## 📁 Repository Structure
 
 ```text
-Agricultural-Data-Analysis-MySQL/
+SQL-Data-Analyst---Agribusiness/
 │
-├── reports/
-│   ├── Week1_Report.pdf
-│   ├── Week2_Report.pdf
-│   ├── Week3_Report.pdf
-│   └── Week4_Report.pdf
+├── Weekly Reports/
+│   ├── SQL Data Analyst - Agribusiness _ Week 1.pdf
+│   ├── SQL Data Analyst - Agribusiness _ Week 2 (1).pdf
+│   ├── SQL Data Analyst - Agribusiness _ Week 3 (1).pdf
+│   └── SQL Data Analyst - Agribusiness _ Week 4 (1).pdf
 │
-├── README.md
-│
-└── Individual weekly repositories
-    ├── agribusiness-crop-production
-    ├── agribusiness-data-modeling-sql
-    ├── agribusiness-performance-analysis-sql
-    └── agribusiness-reporting-visualization-sql
+└── README.md
 ```
+
+The individual weekly repositories are linked in the Weekly Breakdown section above.
+
+---
 
 ## 🎯 What This Project Demonstrates
 
@@ -180,10 +159,12 @@ Agricultural-Data-Analysis-MySQL/
 - Identifying patterns and communicating findings
 - Building a connected, end-to-end data analytics workflow
 
+---
+
 ## 👩‍💻 About the Author
 
 **Yashika Puri**  
-Computer Science & Information Technology 
+Computer Science & Information Technology
 
 [GitHub](https://github.com/Yashika051) · [LinkedIn](https://linkedin.com/in/yashika-puri-83a804294) · [Portfolio](https://yashika051.github.io)
 
