@@ -55,7 +55,7 @@ flowchart LR
 
 [↗ Week 1 Repository](https://github.com/Yashika051/agribusiness-crop-production)
 
-[📄 Week 1 Report](reports/Week1_Report.pdf)
+[📄 Week 1 Report](Weekly_Reports/SQL_Data_Analyst-Agribusiness_Week_1.pdf) 
 
 </td>
 <td width="50%" valign="top">
